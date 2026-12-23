@@ -846,6 +846,6 @@ class Component extends DCLogic {
   renderVals() { return Object.assign({}, this.counters ? this.counters() : {}, this._asVals(), this.extra ? this.extra() : {}); }
 }
 </script>
-<script id="xc-js">(function(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('on',e.isIntersecting)})},{rootMargin:'-40% 0px -40% 0px'});document.querySelectorAll('.xc-col').forEach(function(c){io.observe(c)})})();</script>
+<script id="xc-js">addEventListener('load',()=>setTimeout(function(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('on',e.isIntersecting)})},{rootMargin:'-40% 0px -40% 0px'});document.querySelectorAll('.xc-col').forEach(function(c){io.observe(c)})},400));</script>
 </body>
 </html>
