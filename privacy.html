@@ -1,38 +1,122 @@
-<!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Informativa privacy · Ether</title><meta name="description" content="Come Ether tratta i dati di chi visita ethermotion.it: statistiche delle visite senza cookie, assistente chat, servizi esterni e come contattarci.">
+<!doctype html>
+<html lang="it" data-tema="scuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0807">
+<script>(()=>{const R=document.documentElement;let t;try{t=localStorage.getItem("ether-tema")}catch(e){}t=new URLSearchParams(location.search).get("colori")||t;if(t!=="scuro"&&t!=="chiaro")t=matchMedia("(prefers-color-scheme: light)").matches?"chiaro":"scuro";R.dataset.tema=t;document.querySelector("[name=theme-color]").content=t==="chiaro"?"#F1EEED":"#0B0807";const l=document.createElement("link");l.rel="preload";l.as="image";l.setAttribute("imagesrcset",[1,2,3].map(n=>`a/logo-${n}x-${t}.webp ${n}x`).join());document.head.append(l)})()</script>
+<link rel="preload" href="a/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="a/corsivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="a/ether.css?v=047ea729">
+
+<script>document.documentElement.classList.add('js')</script>
+<title>Informativa privacy · Ether</title>
+<meta name="description" content="Come Ether tratta i dati di chi visita ethermotion.it: statistiche delle visite senza cookie, assistente chat, servizi esterni e come contattarci.">
 <link rel="canonical" href="https://ethermotion.it/privacy">
+<link rel="alternate" hreflang="it" href="https://ethermotion.it/privacy">
 <link rel="alternate" hreflang="en" href="https://ethermotion.it/en/privacy">
-<link rel="icon" href="/favicon.png">
-<style>
-body{margin:0;background:#07060B;color:#E9E6F2;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:760px;margin:0 auto;padding:40px 24px 88px}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:48px}
-header img{height:36px;width:auto;display:block}
-a{color:#C4B5FD} a:hover{color:#fff}
-h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.03em;margin:0 0 8px}
-h2{font-size:22px;margin:40px 0 8px;letter-spacing:-.01em}
-p,li{color:#D6D2E3} ul{padding-left:22px} li{margin:4px 0}
-.up{color:#A3A0B5;font-size:14px;margin:0 0 24px} .in{font-size:19px;color:#F4F2FA}
-.l{font-size:15px}
-</style></head><body><main>
-<header><a href="/" aria-label="Ether"><img src="/logo-ether.webp" alt="Ether" width="115" height="36"></a><a class="l" href="/">← Torna al sito</a></header>
-<h1>Informativa privacy</h1><p class="up">Aggiornata il 23 dicembre 2026</p><p class="in">In parole semplici: contiamo le visite in modo anonimo, non ti chiediamo dati per navigare e non salviamo le tue conversazioni con l’assistente. Qui sotto trovi i dettagli.</p>
-<h2>Chi è il titolare</h2><p>Il titolare del trattamento è <strong>Ether Motion</strong>, Palermo, Italia.</p>
-<p>Per qualsiasi domanda: <a href="mailto:info@ethermotion.it">info@ethermotion.it</a> oppure <a href="https://wa.me/393921248023">WhatsApp</a>.</p><h2>Come contiamo le visite</h2><p>Il sito misura le visite con <strong>Cloudflare Web Analytics</strong>. Cloudflare dichiara che questa statistica non usa cookie né altri dati salvati nel tuo browser e non crea impronte digitali per riconoscere le persone. Noi vediamo solo numeri aggregati, mai una persona singola.</p>
-<p>Si misurano:</p>
-<ul><li>le pagine viste e il numero di visite;</li><li>il paese da cui arrivi;</li><li>il browser e il tipo di dispositivo (telefono, computer, tablet);</li><li>da quale sito o link arrivi;</li><li>la velocità con cui si carica la pagina.</li></ul>
-<p>Ci serve a capire quali pagine funzionano e a migliorare il sito (interesse legittimo del titolare, art. 6.1.f del GDPR). Non facciamo pubblicità mirata e non vendiamo dati.</p><h2>L’assistente «Chiedi a Ether»</h2><p>L’assistente è un’intelligenza artificiale, non una persona. Quando scrivi una domanda, il testo (con gli ultimi messaggi della conversazione e il nome della pagina in cui sei) passa dal nostro servizio su Cloudflare a <strong>Claude</strong>, il modello di Anthropic, che prepara la risposta. Lo facciamo per rispondere alla tua richiesta (art. 6.1.b del GDPR).</p>
-<ul><li><strong>Ether non salva le conversazioni.</strong> Il nostro servizio registra solo dati tecnici senza il testo: lingua, pagina, tempo di risposta ed esito.</li>
-<li>Il tuo indirizzo IP resta solo nella memoria temporanea del servizio, per limitare le domande ripetute, e non viene mandato a Claude.</li>
-<li>Anthropic può conservare i messaggi per un periodo limitato, secondo le sue regole: <a href="https://www.anthropic.com/legal/privacy" rel="noopener">informativa di Anthropic</a>.</li>
-<li>Non scrivere all’assistente dati personali delicati (salute, documenti, password). Per un preventivo o una richiesta seria passa a una persona su WhatsApp.</li></ul>
-<p>La conversazione resta solo nella scheda del tuo browser mentre navighi (memoria di sessione) e sparisce quando chiudi la scheda. Non viene inviata a noi.</p><h2>Servizi esterni usati dal sito</h2><p>Per funzionare, le pagine caricano file da altri servizi, che ricevono il tuo indirizzo IP e i dati tecnici del browser:</p>
-<ul><li><strong>Cloudflare</strong>: porta il sito ai visitatori, lo protegge e fa girare le statistiche e l’assistente;</li>
-<li><strong>GitHub Pages</strong> (GitHub): ospita i file del sito;</li>
-<li><strong>Google Fonts</strong>: i caratteri del testo;</li>
-<li><strong>jsDelivr</strong>: due programmi che disegnano le pagine.</li></ul>
-<p>Alcuni di questi fornitori hanno sede negli Stati Uniti: i dati possono essere trattati fuori dallo Spazio economico europeo, con le garanzie previste dal GDPR indicate nelle loro informative.</p>
-<p>Se clicchi su WhatsApp, Instagram o TikTok lasci il nostro sito: da lì valgono le regole di quei servizi.</p><h2>I tuoi diritti</h2><p>Puoi chiederci di accedere ai tuoi dati, correggerli, cancellarli, limitarne l’uso o opporti al trattamento. Scrivici ai contatti qui sopra. Se pensi che i tuoi dati non siano trattati bene, puoi rivolgerti al <a href="https://www.garanteprivacy.it" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
-<p class="up" style="margin-top:48px"><a href="/en/privacy" hreflang="en">English version</a></p>
-</main></body></html>
+<link rel="alternate" hreflang="x-default" href="https://ethermotion.it/privacy">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ether">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Informativa privacy · Ether">
+<meta property="og:description" content="Come Ether tratta i dati di chi visita ethermotion.it: statistiche delle visite senza cookie, assistente chat, servizi esterni e come contattarci.">
+<meta property="og:url" content="https://ethermotion.it/privacy">
+<meta property="og:image" content="https://ethermotion.it/a/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ether">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Informativa privacy · Ether">
+<meta name="twitter:description" content="Come Ether tratta i dati di chi visita ethermotion.it: statistiche delle visite senza cookie, assistente chat, servizi esterni e come contattarci.">
+<meta name="twitter:image" content="https://ethermotion.it/a/og-home.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ether","item":"https://ethermotion.it/"},{"@type":"ListItem","position":2,"name":"Privacy","item":"https://ethermotion.it/privacy"}]},{"@type":"WebPage","@id":"https://ethermotion.it/privacy#pagina","url":"https://ethermotion.it/privacy","name":"Informativa privacy · Ether","description":"Come Ether tratta i dati di chi visita ethermotion.it: statistiche delle visite senza cookie, assistente chat, servizi esterni e come contattarci.","inLanguage":"it","isPartOf":{"@id":"https://ethermotion.it/#sito"},"primaryImageOfPage":"https://ethermotion.it/a/og-home.jpg","dateModified":"2026-12-24"}]}</script>
+</head>
+<body>
+<!--email_off-->
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<nav class="nav" aria-label="Principale">
+  <div class="nav-vetro">
+    <a class="nav-logo" href="./" aria-label="Ether, torna alla home"><span class="lucido" role="img" aria-label="Ether"></span></a>
+    <div class="nav-voci" id="voci"><div>
+      <a href="flow"><svg class="gl" viewBox="-190 -1250 1700 1400" aria-hidden="true"><path class="gl-f" pathLength="1" d="M-101 -99l85 62 34 19 41 12 44 1 58-13 58-27 56-42 55-57 55-77 43-85 30-90 16-88 1-79-5-35-10-32-14-25-18-20-19-11-22-3-22 3-20 10-23 18-19 22-36 64-26 81-13 84 1 89 13 84 26 75 32 56 44 47 49 32 51 17 54 3 58-12 58-27 57-40 40-38 39-45 38-53 33-56 30-63 26-65 20-67 15-63 9-65 3-64-3-60-9-49-16-41-21-31-26-20-30-7-22 2-26 10-27 20-24 25-44 72-34 89-22 102-9 104 5 105 19 98 27 75 38 64 43 47 54 35 56 16 64-1 61-18 65-36 50-41 49-50 48-64 42-68 39-75 34-84 28-85 20-83 13-84 6-84-3-75-11-69-19-56-26-40-34-25-35-7-28 4-26 12-27 20-27 29-49 75-41 96-30 111-18 119-4 119 10 115 25 107 38 92 24 38 28 35 29 27 32 22 31 14 33 8 28 1 25-8 26-23 36-68 24-32"/><circle cx="391" cy="-700" r="90"/><circle cx="820" cy="-880" r="90"/><circle cx="1248" cy="-1060" r="90"/></svg>
+<b>Flow</b><small>Il lavoro ripetitivo si fa da solo</small></a>
+      <a href="web"><svg class="gl" viewBox="-190 -1250 1700 1400" aria-hidden="true"><path class="gl-f" pathLength="1" d="M-120 -710l1265 1 44 5 36 13 31 22 21 26 16 40 6 49 1 260-5 75-13 52-23 49-31 39-41 35-30 17-37 14-78 12-725 1-70-2-45-6-47-14-39-21-38-30-32-38-24-44-14-47-6-44-2-65 0-430 5-79 13-53 23-49 34-42 42-34 31-17 37-13 39-8 44-3 725-1 94 7 38 12 30 16 31 24 22 26 16 25 13 31 27 110 14 25 16 18 22 17 31 14 33 7 50 3"/><circle cx="250" cy="-871" r="42"/><circle cx="380" cy="-871" r="42"/><circle cx="510" cy="-871" r="42"/><path d="M876 -387 876 -20 973 -110 1038 31 1103 2 1042 -135 1164 -142z"/></svg>
+<b>Web</b><small>Siti che fanno prenotare</small></a>
+      <a href="chat"><svg class="gl" viewBox="-190 -1250 1700 1400" aria-hidden="true"><path class="gl-f" pathLength="1" d="M-120 -680l1270 2 53 10 42 24 31 36 18 49 2 39-5 39-12 43-20 40-22 32-31 32-36 27-40 20-52 15-59 6-570 1-60 3-44 7-57 18-58 30-60 44-121 103-28 16-26 5-23-7-17-17-10-30-2-38 7-79 42-257 7-100 2-169 10-74 13-43 18-41 47-70 63-57 37-24 41-18 82-22 109-5 515 1 70 7 57 16 54 25 45 31 44 40 33 44 22 38 17 42 13 48 16 92 10 27 16 23 21 19 30 14 34 7 44 3"/><circle cx="380" cy="-680" r="90"/><circle cx="650" cy="-680" r="90"/><circle cx="920" cy="-680" r="90"/></svg>
+<b>Chat</b><small>L’assistente che risponde ai clienti</small></a>
+      <a href="social"><svg class="gl" viewBox="-190 -1250 1700 1400" aria-hidden="true"><path class="gl-f" pathLength="1" d="M360 0l56 20 43 6 39-4 40-16 54-36 166-136 271-198 91-86 31-38 28-42 22-44 14-42 10-49 3-45-5-49-11-43-17-41-23-38-29-34-34-30-37-23-46-20-48-11-54-3-50 6-47 14-40 20-32 22-32 31-50 64-17 11-18 4-14-4-17-11-60-75-54-42-69-30-38-8-40-2-44 3-39 8-37 14-35 19-32 23-29 27-25 31-20 34-16 36-10 39-6 39 0 45 5 39 11 43 35 77 57 76 79 75 79 62 207 149 184 146 58 28 57 13 54-4 60-21"/><circle cx="1260" cy="-1010" r="52"/><circle cx="1380" cy="-1120" r="79"/><circle cx="1210" cy="-1190" r="38"/></svg>
+<b>Social</b><small>Un profilo sempre vivo</small></a>
+      <a href="motion"><svg class="gl" viewBox="-190 -1250 1700 1400" aria-hidden="true"><path class="gl-f" pathLength="1" d="M0 -100l71 37 60 26 61 20 59 12 120 7 300-6 54-8 53-14 51-20 45-22 46-29 43-34 39-39 32-38 38-59 28-58 22-66 12-64 4-70-4-64-13-64-20-61-31-63-35-54-43-50-48-43-57-40-57-30-61-23-63-14-55-7-50 0-54 5-49 9-53 16-46 19-86 51-42 35-35 35-35 42-27 42-26 49-18 46-23 97-5 55 1 50 15 98 17 52 20 46 52 85 36 42 36 34 81 58 44 23 51 20 102 24"/><path d="M540 -680 810 -520 540 -360z"/></svg>
+<b>Motion</b><small>Spot, reel e video</small></a>
+      <a class="nav-prezzi" href="prezzi">Preventivo</a>
+      <a class="nav-lingua" href="en/privacy" hreflang="en" lang="en">English</a>
+    </div></div>
+    <div class="nav-lato">
+      <a class="nav-lingua" href="en/privacy" hreflang="en" lang="en" aria-label="EN, English">EN</a>
+      <button class="nav-tema" type="button" aria-label="Cambia i colori: chiaro o scuro"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+      <a class="nav-parla" href="./#contatti">Parliamone</a>
+      <button class="nav-menu" type="button" aria-expanded="false" aria-controls="voci"><span class="sr">Menu</span><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M8 13H36C44 13 47 19 44.500 26C42.500 31.500 38 34 34.500 30.500L13.500 9.500"/><path d="M8 27H36C44 27 47 21 44.500 14C42.500 8.500 38 6 34.500 9.500L13.500 30.500"/></svg></button>
+    </div>
+  </div>
+  <svg class="nav-filo" aria-hidden="true"><defs><linearGradient id="nav-tinta"><stop class="nav-t1"/><stop class="nav-t2" offset=".5"/><stop class="nav-t3" offset="1"/></linearGradient></defs><path/></svg><i class="nav-perla" aria-hidden="true"></i>
+</nav>
+
+<main id="contenuto" class="lg">
+  <header>
+    <h1>Informativa privacy</h1>
+    <p>In parole semplici: contiamo le visite in modo anonimo, non ti chiediamo dati per navigare e non salviamo le tue conversazioni con l’assistente.</p>
+    <p class="lg-data">Aggiornata il 24 dicembre 2026</p>
+  </header>
+  <section aria-labelledby="lg1"><h2 id="lg1">Chi è il titolare</h2><div>
+    <p>Il titolare del trattamento è <strong>Ether Motion</strong>, Palermo, Italia.</p>
+    <p>Per qualsiasi domanda: <a href="mailto:info@ethermotion.it">info@ethermotion.it</a> oppure <a data-wa data-wa-msg="Ciao Ether! Ho una domanda sulla privacy." href="https://wa.me/393921248023?text=">WhatsApp</a>.</p>
+  </div></section>
+  <section aria-labelledby="lg2"><h2 id="lg2">Come contiamo le visite</h2><div>
+    <p>Il sito misura le visite con <strong>Cloudflare Web Analytics</strong>. Cloudflare dichiara che questa statistica non usa cookie né altri dati salvati nel tuo browser e non crea impronte digitali per riconoscere le persone. Noi vediamo solo numeri aggregati, mai una persona singola.</p>
+    <p>Si misurano:</p>
+    <ul><li>le pagine viste e il numero di visite;</li><li>il paese da cui arrivi;</li><li>il browser e il tipo di dispositivo (telefono, computer, tablet);</li><li>da quale sito o link arrivi;</li><li>la velocità con cui si carica la pagina.</li></ul>
+    <p>Ci serve a capire quali pagine funzionano e a migliorare il sito (interesse legittimo del titolare, art. 6.1.f del GDPR). Non facciamo pubblicità mirata e non vendiamo dati.</p>
+  </div></section>
+  <section aria-labelledby="lg3"><h2 id="lg3">L’assistente «Chiedi a Ether»</h2><div>
+    <p>L’assistente è un’intelligenza artificiale, non una persona. Quando scrivi una domanda, il testo (con gli ultimi messaggi della conversazione e il nome della pagina in cui sei) passa dal nostro servizio su Cloudflare a <strong>Claude</strong>, il modello di Anthropic, che prepara la risposta. Lo facciamo per rispondere alla tua richiesta (art. 6.1.b del GDPR).</p>
+    <ul>
+      <li><strong>Ether non salva le conversazioni.</strong> Il nostro servizio registra solo dati tecnici senza il testo: lingua, pagina, tempo di risposta ed esito.</li>
+      <li>Il tuo indirizzo IP resta solo nella memoria temporanea del servizio, per limitare le domande ripetute, e non viene mandato a Claude.</li>
+      <li>Anthropic può conservare i messaggi per un periodo limitato, secondo le sue regole: <a href="https://www.anthropic.com/legal/privacy" rel="noopener">informativa di Anthropic</a>.</li>
+      <li>Non scrivere all’assistente dati personali delicati (salute, documenti, password). Per un caso delicato scrivi alla squadra.</li>
+    </ul>
+    <p>La conversazione resta solo nella scheda del tuo browser mentre navighi (memoria di sessione) e sparisce quando chiudi la scheda. Non viene inviata a noi.</p>
+  </div></section>
+  <section aria-labelledby="lg4"><h2 id="lg4">Cosa resta nel tuo browser</h2><div>
+    <p>Il sito ricorda alcune scelte, solo nel tuo browser:</p>
+    <ul><li>il colore, chiaro o scuro, finché non cancelli i dati del sito;</li><li>l’attività che hai scelto, il foglio del preventivo, la conversazione con l’assistente e la richiesta che ti prepara, finché non chiudi la scheda.</li></ul>
+    <p>A noi non arriva niente, finché non decidi tu di mandarci il messaggio su WhatsApp o per email.</p>
+  </div></section>
+  <section aria-labelledby="lg5"><h2 id="lg5">Servizi esterni usati dal sito</h2><div>
+    <p>Per funzionare, il sito si appoggia a due servizi, che ricevono il tuo indirizzo IP e i dati tecnici del browser:</p>
+    <ul><li><strong>Cloudflare</strong>: porta il sito ai visitatori, lo protegge e fa girare le statistiche e l’assistente;</li><li><strong>GitHub Pages</strong> (GitHub): ospita i file del sito.</li></ul>
+    <p>Caratteri, immagini, video e programmi stanno sul nostro sito: le pagine non li caricano da altri.</p>
+    <p>Questi fornitori hanno sede negli Stati Uniti: i dati possono essere trattati fuori dallo Spazio economico europeo, con le garanzie previste dal GDPR indicate nelle loro informative.</p>
+    <p>Se clicchi su WhatsApp, Instagram o TikTok lasci il nostro sito: da lì valgono le regole di quei servizi.</p>
+  </div></section>
+  <section aria-labelledby="lg6"><h2 id="lg6">I tuoi diritti</h2><div>
+    <p>Puoi chiederci di accedere ai tuoi dati, correggerli, cancellarli, limitarne l’uso o opporti al trattamento. Scrivici ai contatti qui sopra. Se pensi che i tuoi dati non siano trattati bene, puoi rivolgerti al <a href="https://www.garanteprivacy.it" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
+  </div></section>
+</main>
+<footer class="fondo">
+  <a class="fo-logo" href="./" aria-label="Ether, torna alla home"><span class="lucido" role="img" aria-label="Ether"></span></a>
+  <nav aria-label="In fondo alla pagina"><a href="flow">Flow</a><a href="web">Web</a><a href="chat">Chat</a><a href="social">Social</a><a href="motion">Motion</a><a href="prezzi">Preventivo</a></nav>
+  <nav aria-label="Social"><a href="https://www.instagram.com/ethermotion.it/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@ether.motion" rel="noopener">TikTok</a></nav>
+  <p><span>Palermo, e tutta Italia</span><a href="privacy" aria-current="page">Privacy</a><a href="en/privacy" hreflang="en" lang="en">English</a></p>
+</footer>
+
+<script src="a/base.js?v=047ea729" defer></script>
+<!--/email_off-->
+</body>
+</html>
