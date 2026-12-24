@@ -20,7 +20,7 @@
       if (t < 1) return requestAnimationFrame(passo);
       penna.classList.add('via'); setTimeout(() => finito(f), 700); fine();
     };
-    requestAnimationFrame(passo);
+    passo(document.timeline.currentTime); // il primo passo subito: aspettando il fotogramma dopo, per un attimo si vedrebbe il filo già tutto scritto
   });
 
   addEventListener('tema', () => pronte.forEach((_, f) => vesti(f)));

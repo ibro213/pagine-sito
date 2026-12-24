@@ -103,7 +103,7 @@
 
   /* si carica quando si avvicina; la prima volta che è in vista racconta da sola tre voci, poi aspetta */
   let inCorso; function carica() {
-    return inCorso ||= new Promise(ok => { const s = document.createElement('script'); s.src = A + 'mestieri.js?v=047ea729'; s.onload = ok; document.head.append(s); }).then(() => { ({ M, RI } = window.ETHER_MESTIERI); scaffala(); let n, k; try { n = RI.find(r => r[0] === sessionStorage.getItem('ether_settore')); k = sessionStorage.getItem('ether_mestiere'); } catch (e) {} mostra(n ? n[2] : M[k] ? k : 'ristorante', n && n[0]); new ResizeObserver(disegna).observe(palco); });
+    return inCorso ||= new Promise(ok => { const s = document.createElement('script'); s.src = A + 'mestieri.js?v=5fc440e0'; s.onload = ok; document.head.append(s); }).then(() => { ({ M, RI } = window.ETHER_MESTIERI); scaffala(); let n, k; try { n = RI.find(r => r[0] === sessionStorage.getItem('ether_settore')); k = sessionStorage.getItem('ether_mestiere'); } catch (e) {} mostra(n ? n[2] : M[k] ? k : 'ristorante', n && n[0]); new ResizeObserver(disegna).observe(palco); });
   }
   new IntersectionObserver((v, o) => { if (v.some(e => e.isIntersecting)) { o.disconnect(); carica(); } }, { rootMargin: '1400px 0px' }).observe(sez);
   let giro; new IntersectionObserver((v, o) => v.forEach(e => {

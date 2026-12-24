@@ -7,7 +7,7 @@
 <script>(()=>{const R=document.documentElement;let t;try{t=localStorage.getItem("ether-tema")}catch(e){}t=new URLSearchParams(location.search).get("colori")||t;if(t!=="scuro"&&t!=="chiaro")t=matchMedia("(prefers-color-scheme: light)").matches?"chiaro":"scuro";R.dataset.tema=t;document.querySelector("[name=theme-color]").content=t==="chiaro"?"#F1EEED":"#0B0807";const l=document.createElement("link");l.rel="preload";l.as="image";l.setAttribute("imagesrcset",[1,2,3].map(n=>`../a/logo-${n}x-${t}.webp ${n}x`).join());document.head.append(l)})()</script>
 <link rel="preload" href="../a/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../a/corsivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../a/ether.css?v=047ea729">
+<link rel="stylesheet" href="../a/ether.css?v=5fc440e0">
 
 <script>document.documentElement.classList.add('js')</script>
 <title>Privacy policy · Ether</title>
@@ -116,7 +116,7 @@
   <p><span>Palermo, Italy</span><a href="privacy" aria-current="page">Privacy</a><a href="../privacy" hreflang="it" lang="it">Italiano</a></p>
 </footer>
 
-<script src="../a/base.en.js?v=047ea729" defer></script>
+<script src="../a/base.en.js?v=5fc440e0" defer></script>
 <!--/email_off-->
 </body>
 </html>
