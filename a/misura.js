@@ -3,7 +3,7 @@
 (() => {
   const S = document.querySelector('.mi-corpo'); if (!S) return;
   const q = s => S.querySelector(s), qq = s => [...S.querySelectorAll(s)], fila = q('.mi-fila'), V = q('.mi-v'), F = qq('.mi-filo path'), cur = q('.mi-cursore'), ogg = q('.mi-ogg'), U = qq('.mi-u'), wa = q('.mi-fine .bottone'), voce = q('[role=status]'), asse = q('.mi-asse');
-  const G = ['0', '1', '2'].map(g => qq(`[data-g="${g}"] input`)), R = qq('.mi-a').map(a => [...a.children]), calmo = matchMedia('(prefers-reduced-motion: reduce)').matches, base = document.currentScript.src.replace(/[^/]*$/, ''), WA = 'https://wa.me/393921248023?text=';
+  const G = ['0', '1', '2'].map(g => qq(`[data-g="${g}"] input`)), R = qq('.mi-a').map(a => [...a.children]), calmo = matchMedia('(prefers-reduced-motion: reduce)').matches, base = document.currentScript.src.replace(/[^/]*$/, ''), WA = 'https://wa.me/393913085741?text=';
   const scorre = () => fila.scrollWidth > fila.clientWidth + 20, tema = () => document.documentElement.dataset.tema, qui = [0, 0, 1];
 
   /* il tavolo. px, py: dove cade un punto (x, y), in unità, prima di moltiplicare per la scala */

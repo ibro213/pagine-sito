@@ -4,7 +4,7 @@
   const F = document.querySelector('.fg'); if (!F) return;
   const D = JSON.parse(F.querySelector('script').textContent), T = F.parentNode, P = T.querySelector('.penna'), R = F.querySelector('.fg-r'), avviso = F.querySelector('[role=status]');
   const sel = F.querySelector('select'), nome = F.querySelector('[name=nome]'), voci = [...F.querySelectorAll('[name=voce]')], quando = [...F.querySelectorAll('[name=quando]')];
-  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches, WA = 'https://wa.me/393921248023?text=', NOMI = { flow: 'Flow', web: 'Web', chat: 'Chat', social: 'Social', motion: 'Motion' };
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches, WA = 'https://wa.me/393913085741?text=', NOMI = { flow: 'Flow', web: 'Web', chat: 'Chat', social: 'Social', motion: 'Motion' };
   const passo = () => new Promise(requestAnimationFrame), riga = k => R.querySelector(`[data-riga=${k}] dd`);
 
   // le righe

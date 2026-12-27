@@ -69,7 +69,7 @@
   };
 
   // WhatsApp parte col messaggio già scritto e, se l'hai scelta, con la tua attività
-  const WA = 'https://wa.me/393921248023?text=', SOLITO = 'Ciao Ether! Ho visto il sito e vorrei qualche informazione.';
+  const WA = 'https://wa.me/393913085741?text=', SOLITO = 'Ciao Ether! Ho visto il sito e vorrei qualche informazione.';
   const messaggio = (testo, settore) => settore ? testo.replace(/^(Ciao Ether!) ?/, `$1 Ho un’attività: ${settore}. `) : testo;
   const prepara = () => {
     const s = mem('settore');

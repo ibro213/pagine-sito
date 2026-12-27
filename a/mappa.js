@@ -91,7 +91,7 @@
     const q = piano(inp.value.trim()); if (!M || q.length < 2) { lista.hidden = true; inp.setAttribute('aria-expanded', 'false'); return; }
     trovati = RI.map(r => { const n = piano(r[0]), s = piano(r[1]); return [r, n.startsWith(q) ? 4 : n.split(/[ ,]+/).some(w => w.startsWith(q)) ? 3 : s.split(' ').some(w => w.startsWith(q)) ? 2 : n.includes(q) || s.includes(q) ? 1 : 0]; }).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 6).map(x => x[0]);
     scelto = trovati.length ? 0 : -1;
-    lista.innerHTML = trovati.map((r, i) => `<li role="option" id="mp-o${i}" aria-selected="${i === scelto}">${r[0]}</li>`).join('') || `<li class="niente">Non è in elenco, ma la conosciamo volentieri. <a href="https://wa.me/393921248023?text=${encodeURIComponent('Ciao Ether! La mia attività: ' + inp.value.trim())}">Scrivici</a></li>`;
+    lista.innerHTML = trovati.map((r, i) => `<li role="option" id="mp-o${i}" aria-selected="${i === scelto}">${r[0]}</li>`).join('') || `<li class="niente">Non è in elenco, ma la conosciamo volentieri. <a href="https://wa.me/393913085741?text=${encodeURIComponent('Ciao Ether! La mia attività: ' + inp.value.trim())}">Scrivici</a></li>`;
     lista.hidden = false; inp.setAttribute('aria-expanded', 'true'); segna();
   }
   function segna() { lista.querySelectorAll('[role=option]').forEach((l, i) => l.setAttribute('aria-selected', i === scelto)); if (scelto >= 0) inp.setAttribute('aria-activedescendant', 'mp-o' + scelto); else inp.removeAttribute('aria-activedescendant'); }
@@ -103,7 +103,7 @@
 
   /* si carica quando si avvicina; la prima volta che è in vista racconta da sola tre voci, poi aspetta */
   let inCorso; function carica() {
-    return inCorso ||= new Promise(ok => { const s = document.createElement('script'); s.src = A + 'mestieri.js?v=5fc440e0'; s.onload = ok; document.head.append(s); }).then(() => { ({ M, RI } = window.ETHER_MESTIERI); scaffala(); let n, k; try { n = RI.find(r => r[0] === sessionStorage.getItem('ether_settore')); k = sessionStorage.getItem('ether_mestiere'); } catch (e) {} mostra(n ? n[2] : M[k] ? k : 'ristorante', n && n[0]); new ResizeObserver(disegna).observe(palco); });
+    return inCorso ||= new Promise(ok => { const s = document.createElement('script'); s.src = A + 'mestieri.js?v=1f635509'; s.onload = ok; document.head.append(s); }).then(() => { ({ M, RI } = window.ETHER_MESTIERI); scaffala(); let n, k; try { n = RI.find(r => r[0] === sessionStorage.getItem('ether_settore')); k = sessionStorage.getItem('ether_mestiere'); } catch (e) {} mostra(n ? n[2] : M[k] ? k : 'ristorante', n && n[0]); new ResizeObserver(disegna).observe(palco); });
   }
   new IntersectionObserver((v, o) => { if (v.some(e => e.isIntersecting)) { o.disconnect(); carica(); } }, { rootMargin: '1400px 0px' }).observe(sez);
   let giro; new IntersectionObserver((v, o) => v.forEach(e => {
