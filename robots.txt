@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# non sono pagine: l'assistente e il mascheramento email di Cloudflare
+Disallow: /api/
+Disallow: /cdn-cgi/
 
 Sitemap: https://ethermotion.it/sitemap.xml
